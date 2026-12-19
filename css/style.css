@@ -1,0 +1,367 @@
+/* ==========================================================================
+   BayarKita — Custom Styles (Mobile-First & Print Friendly)
+   ========================================================================== */
+
+:root {
+  --brand-primary: #059669;
+  --brand-hover: #047857;
+}
+
+/* Safe area for mobile devices with home indicator */
+.safe-area-pb {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+}
+
+/* Hide horizontal scrollbar on mobile category tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Desktop Navigation Links */
+.nav-link-desktop {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #64748b;
+  transition: all 0.18s ease;
+}
+
+.dark .nav-link-desktop {
+  color: #94a3b8;
+}
+
+.nav-link-desktop:hover {
+  color: #0f172a;
+  background-color: #f1f5f9;
+}
+
+.dark .nav-link-desktop:hover {
+  color: #f8fafc;
+  background-color: #1e293b;
+}
+
+.nav-link-desktop.active {
+  color: #059669;
+  background-color: #ecfdf5;
+}
+
+.dark .nav-link-desktop.active {
+  color: #34d399;
+  background-color: rgba(16, 185, 129, 0.15);
+}
+
+/* Mobile Bottom Navigation Links (NIM Genap Mobile Focus) */
+.nav-link-mobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: #64748b;
+  transition: all 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dark .nav-link-mobile {
+  color: #94a3b8;
+}
+
+.nav-link-mobile.active {
+  color: #059669;
+  background-color: #ecfdf5;
+}
+
+.dark .nav-link-mobile.active {
+  color: #34d399;
+  background-color: rgba(16, 185, 129, 0.15);
+}
+
+/* Quick Service Cards on Dashboard */
+.quick-service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 0.5rem;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dark .quick-service-card {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}
+
+.quick-service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -6px rgba(16, 185, 129, 0.18);
+  border-color: #a7f3d0;
+}
+
+.dark .quick-service-card:hover {
+  border-color: #065f46;
+}
+
+.quick-service-card:active {
+  transform: scale(0.97);
+}
+
+/* Category & Sub Tabs */
+.bill-cat-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  padding: 0.625rem 1rem;
+  border-radius: 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  transition: all 0.15s ease;
+}
+
+.dark .bill-cat-tab {
+  background-color: #0f172a;
+  border-color: #1e293b;
+  color: #cbd5e1;
+}
+
+.bill-cat-tab.active {
+  background-color: #059669;
+  border-color: #059669;
+  color: #ffffff;
+  box-shadow: 0 4px 12px -2px rgba(5, 150, 105, 0.35);
+}
+
+.bill-cat-tab.active i {
+  color: #ffffff !important;
+}
+
+.spp-mode-tab,
+.pulsa-type-tab {
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #64748b;
+  transition: all 0.15s ease;
+}
+
+.dark .spp-mode-tab,
+.dark .pulsa-type-tab {
+  color: #94a3b8;
+}
+
+.spp-mode-tab.active,
+.pulsa-type-tab.active {
+  background-color: #ffffff;
+  color: #059669;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.dark .spp-mode-tab.active,
+.dark .pulsa-type-tab.active {
+  background-color: #0f172a;
+  color: #34d399;
+}
+
+/* Form Inputs & Buttons */
+.form-input {
+  width: 100%;
+  padding: 0.6875rem 0.875rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid #e2e8f0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.dark .form-input {
+  border-color: #334155;
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #10b981;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.dark .form-input:focus {
+  background-color: #0f172a;
+}
+
+.form-input.input-error {
+  border-color: #e11d48;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.12);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.875rem;
+  background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.875rem;
+  box-shadow: 0 4px 14px -3px rgba(5, 150, 105, 0.4);
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: 0 6px 18px -3px rgba(5, 150, 105, 0.5);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Demo Chips */
+.demo-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.28rem 0.6rem;
+  border-radius: 0.5rem;
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  transition: all 0.15s ease;
+}
+
+.dark .demo-chip {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+.demo-chip:hover {
+  background-color: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #047857;
+}
+
+.dark .demo-chip:hover {
+  background-color: rgba(16, 185, 129, 0.15);
+  border-color: #059669;
+  color: #34d399;
+}
+
+/* Modals */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0.75rem;
+  animation: fadeIn 0.18s ease-out;
+}
+
+@media (min-width: 640px) {
+  .modal-backdrop {
+    align-items: center;
+    padding: 1.5rem;
+  }
+}
+
+.modal-backdrop.hidden {
+  display: none;
+}
+
+.modal-panel {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  border: 1px solid #e2e8f0;
+  animation: slideUp 0.22s ease-out;
+}
+
+.dark .modal-panel {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}
+
+/* View Section Fade */
+.view-section.active {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Toast Animation */
+.toast-item {
+  pointer-events: auto;
+  animation: toastIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(-10px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Print Media Query: Print ONLY the receipt cleanly */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #modal-receipt,
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible;
+  }
+  #modal-receipt {
+    position: absolute;
+    inset: 0;
+    background: #ffffff !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+  .modal-panel {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    max-width: 100% !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
